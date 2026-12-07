@@ -2,6 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg"
      width="1280"
      height="790"
+     rx="20"
      viewBox="0 0 1280 790"
      role="img"
      aria-labelledby="title desc">
@@ -107,13 +108,14 @@
   </style>
 </defs>
 
-<!-- FULL-WIDTH TERMINAL BACKGROUND -->
-<rect width="1280" height="790" fill="url(#background)"/>
+<!-- FULL-WIDTH BACKGROUND WITH ROUNDED CORNERS -->
+<rect x="0" y="0" width="1280" height="790"
+      rx="20" ry="20"
+      fill="url(#background)"/>
 
-<rect width="1280" height="790" fill="url(#grid)"/>
-
-<rect x="35" y="25" width="1210" height="740"
-      rx="16" fill="url(#grid)"/>
+<rect x="0" y="0" width="1280" height="790"
+      rx="20" ry="20"
+      fill="url(#grid)"/>
 
 <!-- TERMINAL HEADER -->
 <!-- FULL-WIDTH TERMINAL HEADER -->
