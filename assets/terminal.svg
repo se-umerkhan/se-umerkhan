@@ -319,7 +319,7 @@
 <text x="202" y="727" fill="#60a5fa" font-size="15">~</text>
 <text x="217" y="727" fill="#ffffff" font-size="15">$</text>
 
-<text x="239" y="727" class="command">echo "BUILD. LEARN. REPEAT."</text>
+<text x="239" y="727" class="command">echo "BUILD. AUTOMATE. DEPLOY."</text>
 
 <rect x="523" y="710" width="9" height="21"
       fill="#00e5ff" filter="url(#glow)">
