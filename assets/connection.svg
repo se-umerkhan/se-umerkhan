@@ -93,16 +93,16 @@
     <text x="290" y="228" class="mono url" text-anchor="middle">umerkhan.framer.website</text>
   </g>
 
-  <!-- GitHub node -->
+  <!-- Behance node -->
   <g>
     <circle cx="990" cy="145" r="36" fill="#111426" stroke="#A78BFA" stroke-width="1.5"/>
     <circle cx="990" cy="145" r="25" fill="none" stroke="#A78BFA" opacity="0.35"/>
-    <text x="990" y="152" class="mono" fill="#C4B5FD" font-size="20" text-anchor="middle">G</text>
+    <text x="990" y="152" class="mono" fill="#C4B5FD" font-size="20" text-anchor="middle">B</text>
     <circle cx="1016" cy="119" r="4" fill="#34D399">
       <animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/>
     </circle>
-    <text x="990" y="205" class="mono label" text-anchor="middle">GITHUB</text>
-    <text x="990" y="228" class="mono url" text-anchor="middle">github.com/se-umerkhan</text>
+    <text x="990" y="205" class="mono label" text-anchor="middle">BEHANCE</text>
+    <text x="990" y="228" class="mono url" text-anchor="middle">behance.net/muhammedumerkhan</text>
   </g>
 
   <!-- LinkedIn node -->
