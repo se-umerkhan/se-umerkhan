@@ -24,14 +24,14 @@
 
 <img src="./assets/divider.svg" width="100%"/>
 
-## SIGNING OFF
+## 	FIND ME ELSEWHERE
 <p align="center">
   <img src="assets/connection.svg" width="100%">
 </p>
 
 <img src="./assets/divider.svg" width="100%"/>
 
-## UNTIL NEXT COMMIT
+## SIGNING OFF
 
 <p align="center">
   <img src="assets/logout.svg" width="100%">
