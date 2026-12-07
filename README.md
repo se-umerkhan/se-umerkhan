@@ -2,7 +2,7 @@
 
 <img src="./assets/banner.svg" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1200&color=00E5FF&center=true&vCenter=true&width=900&lines=Building+Software...;Exploring+Artificial+Intelligence...;Creating+Digital+Experiences...;Always+Learning..."/>
+
 
 </div>
 
