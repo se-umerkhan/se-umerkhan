@@ -1,224 +1,182 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg
-    xmlns="http://www.w3.org/2000/svg"
-    width="1280"
-    height="320"
-    viewBox="0 0 1280 320">
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1280"
+     height="280"
+     viewBox="0 0 1280 280"
+     role="img"
+     aria-labelledby="title desc">
+
+<title id="title">Umer Khan - Digital Signature</title>
+<desc id="desc">Minimal cinematic developer identity banner.</desc>
 
 <defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#050912"/>
+    <stop offset="100%" stop-color="#0b1830">
+      <animate attributeName="stop-color"
+               values="#0b1830;#11132b;#0b1830"
+               dur="12s"
+               repeatCount="indefinite"/>
+    </stop>
+  </linearGradient>
 
-<linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-<stop offset="0%" stop-color="#05060A">
-<animate attributeName="stop-color"
-values="#05060A;#08111C;#05060A"
-dur="10s"
-repeatCount="indefinite"/>
-</stop>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#00d9ff"/>
+    <stop offset="55%" stop-color="#3979ee"/>
+    <stop offset="100%" stop-color="#8b5cf6"/>
+  </linearGradient>
 
-<stop offset="100%" stop-color="#0F172A">
-<animate attributeName="stop-color"
-values="#0F172A;#0A1A33;#0F172A"
-dur="10s"
-repeatCount="indefinite"/>
-</stop>
-</linearGradient>
+  <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#00e5ff" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#00e5ff" stop-opacity=".8"/>
+    <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+  </linearGradient>
 
-<linearGradient id="scan" x1="0%" y1="0%" x2="0%" y2="100%">
-<stop offset="0%" stop-color="#00E5FF" stop-opacity="0"/>
-<stop offset="50%" stop-color="#00E5FF" stop-opacity=".15"/>
-<stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
-</linearGradient>
+  <radialGradient id="ambient">
+    <stop offset="0%" stop-color="#0876bc" stop-opacity=".18"/>
+    <stop offset="100%" stop-color="#0876bc" stop-opacity="0"/>
+  </radialGradient>
 
-<filter id="glow">
-<feGaussianBlur stdDeviation="5" result="coloredBlur"/>
-<feMerge>
-<feMergeNode in="coloredBlur"/>
-<feMergeNode in="SourceGraphic"/>
-</feMerge>
-</filter>
+  <filter id="glow" x="-50%" y="-100%" width="200%" height="300%">
+    <feGaussianBlur stdDeviation="5" result="blur"/>
+    <feMerge>
+      <feMergeNode in="blur"/>
+      <feMergeNode in="SourceGraphic"/>
+    </feMerge>
+  </filter>
 
-<pattern
-id="grid"
-width="40"
-height="40"
-patternUnits="userSpaceOnUse">
-
-<path
-d="M40 0H0V40"
-fill="none"
-stroke="#103050"
-stroke-width="1"
-opacity=".25"/>
-
-</pattern>
-
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40"
+          fill="none"
+          stroke="#18304a"
+          stroke-width=".7"
+          opacity=".3"/>
+  </pattern>
 </defs>
 
-<rect
-width="1280"
-height="320"
-fill="url(#bg)"/>
+<!-- BACKGROUND -->
+<rect width="1280" height="280" rx="14" fill="url(#bg)"/>
+<rect width="1280" height="280" rx="14" fill="url(#grid)"/>
 
-<rect
-width="1280"
-height="320"
-fill="url(#grid)"/>
+<!-- AMBIENT LIGHT -->
+<ellipse cx="1000" cy="140" rx="370" ry="220" fill="url(#ambient)"/>
 
-<g opacity=".4">
-
-<circle
-cx="200"
-cy="80"
-r="3"
-fill="#00E5FF">
-
-<animate
-attributeName="opacity"
-values=".2;1;.2"
-dur="4s"
-repeatCount="indefinite"/>
-
-</circle>
-
-<circle
-cx="600"
-cy="210"
-r="2"
-fill="#00E5FF">
-
-<animate
-attributeName="opacity"
-values=".1;1;.1"
-dur="6s"
-repeatCount="indefinite"/>
-
-</circle>
-
-<circle
-cx="1000"
-cy="110"
-r="3"
-fill="#00E5FF">
-
-<animate
-attributeName="opacity"
-values=".3;1;.3"
-dur="5s"
-repeatCount="indefinite"/>
-
-</circle>
-
-<circle
-cx="1160"
-cy="260"
-r="2"
-fill="#00E5FF">
-
-<animate
-attributeName="opacity"
-values=".2;1;.2"
-dur="7s"
-repeatCount="indefinite"/>
-
-</circle>
-
+<!-- ABSTRACT ARCHITECTURAL LINES -->
+<g fill="none" stroke="#1c4565" stroke-width="1" opacity=".55">
+  <path d="M820 0 L1060 140 L820 280"/>
+  <path d="M900 0 L1140 140 L900 280"/>
+  <path d="M980 0 L1220 140 L980 280"/>
+  <path d="M1060 0 L1300 140 L1060 280"/>
 </g>
 
-<rect
-x="-1280"
-y="0"
-width="1280"
-height="320"
-fill="url(#scan)">
+<!-- GEOMETRIC ACCENT -->
+<g fill="none" stroke="url(#accent)" opacity=".65">
+  <path d="M880 0 L1040 140 L880 280" stroke-width="1.5"/>
+  <path d="M970 0 L1130 140 L970 280" stroke-width=".8"/>
+</g>
 
-<animate
-attributeName="x"
-from="-1280"
-to="1280"
-dur="5s"
-repeatCount="indefinite"/>
+<!-- LARGE MONOGRAM -->
+<text x="1100" y="194"
+      text-anchor="middle"
+      font-family="Arial, sans-serif"
+      font-size="190"
+      font-weight="800"
+      letter-spacing="-15"
+      fill="#10263e"
+      opacity=".8">
+  UK
+</text>
 
+<text x="1100" y="194"
+      text-anchor="middle"
+      font-family="Arial, sans-serif"
+      font-size="190"
+      font-weight="800"
+      letter-spacing="-15"
+      fill="none"
+      stroke="#1a4a6c"
+      stroke-width=".8"
+      opacity=".65">
+  UK
+</text>
+
+<!-- LEFT IDENTITY -->
+<text x="78" y="105"
+      font-family="JetBrains Mono, Courier New, monospace"
+      font-size="12"
+      letter-spacing="4"
+      fill="#00d9ff">
+  SOFTWARE ENGINEERING
+</text>
+
+<text x="75" y="167"
+      font-family="Arial, Helvetica, sans-serif"
+      font-size="57"
+      font-weight="800"
+      letter-spacing="-1.5"
+      fill="#ffffff">
+  UMER KHAN
+</text>
+
+<!-- SIGNATURE STATEMENT -->
+<text x="80" y="207"
+      font-family="JetBrains Mono, Courier New, monospace"
+      font-size="16"
+      letter-spacing="1"
+      fill="#a6bad0">
+  MAKE IDEAS WORK.
+</text>
+
+<!-- SIGNATURE ACCENT -->
+<rect x="80" y="229" width="390" height="2"
+      rx="1" fill="#18344e"/>
+
+<rect x="80" y="229" width="120" height="2"
+      rx="1" fill="url(#accent)" filter="url(#glow)">
+  <animate attributeName="x"
+           values="80;350;80"
+           dur="7s"
+           repeatCount="indefinite"/>
 </rect>
 
-<text
-x="80"
-y="120"
-font-size="52"
-font-family="JetBrains Mono, monospace"
-font-weight="700"
-fill="#FFFFFF"
-filter="url(#glow)">
-
-UMER KHAN
-
+<!-- RIGHT IDENTITY -->
+<text x="1190" y="244"
+      text-anchor="end"
+      font-family="JetBrains Mono, Courier New, monospace"
+      font-size="12"
+      letter-spacing="1.5"
+      fill="#6c91b4">
+  GITHUB / SE-UMERKHAN
 </text>
 
-<text
-x="82"
-y="160"
-font-size="22"
-font-family="JetBrains Mono, monospace"
-fill="#00E5FF">
+<!-- ANIMATED LIGHT PARTICLES -->
+<g fill="#00e5ff" filter="url(#glow)">
+  <circle cx="850" cy="55" r="2">
+    <animate attributeName="opacity"
+             values=".15;1;.15"
+             dur="3s"
+             repeatCount="indefinite"/>
+  </circle>
 
-Software Engineer • Web Development • AI Automation
+  <circle cx="1190" cy="75" r="2">
+    <animate attributeName="opacity"
+             values="1;.2;1"
+             dur="4s"
+             repeatCount="indefinite"/>
+  </circle>
 
-</text>
+  <circle cx="1010" cy="230" r="2">
+    <animate attributeName="opacity"
+             values=".2;1;.2"
+             dur="5s"
+             repeatCount="indefinite"/>
+  </circle>
+</g>
 
-<text
-x="82"
-y="210"
-font-size="18"
-font-family="JetBrains Mono, monospace"
-fill="#7DD3FC">
+<!-- TOP ACCENT -->
+<rect x="0" y="0" width="1280" height="2" fill="url(#accent)" opacity=".8"/>
 
-Initializing portfolio...
-
-</text>
-
-<rect
-x="310"
-y="194"
-width="10"
-height="22"
-fill="#00E5FF">
-
-<animate
-attributeName="opacity"
-values="1;0;1"
-dur="1s"
-repeatCount="indefinite"/>
-
-</rect>
-
-<line
-x1="80"
-y1="250"
-x2="1200"
-y2="250"
-stroke="#00E5FF"
-stroke-opacity=".25"
-stroke-width="1"/>
-
-<text
-x="80"
-y="285"
-font-size="13"
-font-family="JetBrains Mono, monospace"
-fill="#3BA4F2">
-
-SYSTEM STATUS :: ONLINE
-
-</text>
-
-<text
-x="980"
-y="285"
-font-size="13"
-font-family="JetBrains Mono, monospace"
-fill="#3BA4F2">
-
-github.com/se-umerkhan
-
-</text>
+<!-- BOTTOM EDGE -->
+<rect x="0" y="278" width="1280" height="2" fill="#163d63"/>
 
 </svg>
