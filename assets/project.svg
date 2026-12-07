@@ -95,5 +95,5 @@
 
   <line x1="54" y1="815" x2="1226" y2="815" stroke="#193651"/>
   <text x="56" y="837" class="mono muted">SE-UMERKHAN / SELECTED BUILDS</text>
-  <text x="1224" y="837" class="mono muted" text-anchor="end">BUILD  ·  EXPERIMENT  ·  ITERATE</text>
+  <text x="1224" y="837" class="mono muted" text-anchor="end">BUILD  ·  AUTOMATE  ·  DEPLOY</text>
 </svg>
