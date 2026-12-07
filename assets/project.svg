@@ -1,300 +1,99 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
-<svg xmlns="http://www.w3.org/2000/svg"
-     width="1280"
-     height="520"
-     viewBox="0 0 1280 520">
-
-<defs>
-
-<linearGradient id="bg"
-x1="0%"
-y1="0%"
-x2="100%"
-y2="100%">
-
-<stop offset="0%" stop-color="#04070C"/>
-<stop offset="100%" stop-color="#0C1629"/>
-
-</linearGradient>
-
-<linearGradient id="cyan">
-
-<stop offset="0%" stop-color="#00D9FF"/>
-<stop offset="100%" stop-color="#00F7FF"/>
-
-</linearGradient>
-
-</defs>
-
-<!-- Background -->
-
-<rect
-width="1280"
-height="520"
-rx="18"
-fill="url(#bg)"
-stroke="#153E63"
-stroke-width="2"/>
-
-<!-- Header -->
-
-<text
-x="60"
-y="55"
-fill="#00E5FF"
-font-family="JetBrains Mono, monospace"
-font-size="28">
-
-se-umerkhan@github:~$ tree
-
-</text>
-
-<line
-x1="50"
-y1="75"
-x2="1230"
-y2="75"
-stroke="#163D63"/>
-
-<!-- Tree -->
-
-<text
-x="80"
-y="125"
-fill="#FFFFFF"
-font-family="JetBrains Mono, monospace"
-font-size="22">
-
-.
-
-</text>
-
-<text
-x="80"
-y="165"
-fill="#7DD3FC"
-font-family="JetBrains Mono, monospace"
-font-size="20">
-
-├── AI
-
-</text>
-
-<text
-x="135"
-y="200"
-fill="#38BDF8"
-font-family="JetBrains Mono, monospace"
-font-size="19">
-
-├── Shadow-Strategist
-
-</text>
-
-<text
-x="135"
-y="235"
-fill="#38BDF8"
-font-family="JetBrains Mono, monospace"
-font-size="19">
-
-└── Rogue-Mentor
-
-</text>
-
-<text
-x="80"
-y="285"
-fill="#7DD3FC"
-font-family="JetBrains Mono, monospace"
-font-size="20">
-
-├── WEB
-
-</text>
-
-<text
-x="135"
-y="320"
-fill="#38BDF8"
-font-family="JetBrains Mono, monospace"
-font-size="19">
-
-├── Bounty Network
-
-</text>
-
-<text
-x="135"
-y="355"
-fill="#38BDF8"
-font-family="JetBrains Mono, monospace"
-font-size="19">
-
-└── Cyber Labs
-
-</text>
-
-<text
-x="80"
-y="405"
-fill="#7DD3FC"
-font-family="JetBrains Mono, monospace"
-font-size="20">
-
-├── Automation
-
-</text>
-
-<text
-x="135"
-y="440"
-fill="#38BDF8"
-font-family="JetBrains Mono, monospace"
-font-size="19">
-
-└── Lead Scout
-
-</text>
-
-<text
-x="80"
-y="485"
-fill="#7DD3FC"
-font-family="JetBrains Mono, monospace"
-font-size="20">
-
-└── Coming-Soon...
-
-</text>
-
-<!-- Side panel -->
-
-<rect
-x="760"
-y="110"
-width="420"
-height="310"
-rx="12"
-fill="#09101C"
-stroke="#1A4C79"/>
-
-<text
-x="790"
-y="145"
-fill="#00E5FF"
-font-family="JetBrains Mono, monospace"
-font-size="22">
-
-PROJECT STATUS
-
-</text>
-
-<line
-x1="790"
-y1="160"
-x2="1145"
-y2="160"
-stroke="#154A76"/>
-
-<text
-x="790"
-y="205"
-fill="#FFFFFF"
-font-family="JetBrains Mono, monospace"
-font-size="18">
-
-Repositories
-
-</text>
-
-<text
-x="1120"
-y="205"
-text-anchor="end"
-fill="#00E5FF"
-font-family="JetBrains Mono, monospace"
-font-size="18">
-
-Growing
-
-</text>
-
-<text
-x="790"
-y="250"
-fill="#FFFFFF"
-font-family="JetBrains Mono, monospace"
-font-size="18">
-
-Focus
-
-</text>
-
-<text
-x="1120"
-y="250"
-text-anchor="end"
-fill="#00E5FF"
-font-family="JetBrains Mono, monospace"
-font-size="18">
-
-AI + Web
-
-</text>
-
-<text
-x="790"
-y="295"
-fill="#FFFFFF"
-font-family="JetBrains Mono, monospace"
-font-size="18">
-
-Current Mode
-
-</text>
-
-<text
-x="1120"
-y="295"
-text-anchor="end"
-fill="#00E5FF"
-font-family="JetBrains Mono, monospace"
-font-size="18">
-
-Building
-
-</text>
-
-<text
-x="790"
-y="340"
-fill="#FFFFFF"
-font-family="JetBrains Mono, monospace"
-font-size="18">
-
-Version
-
-</text>
-
-<text
-x="1120"
-y="340"
-text-anchor="end"
-fill="#00E5FF"
-font-family="JetBrains Mono, monospace"
-font-size="18">
-
-v0.94
-
-</text>
-
-<line
-x1="50"
-y1="500"
-x2="1230"
-y2="500"
-stroke="#163D63"/>
-
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="850" viewBox="0 0 1280 850">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#04070C"/>
+      <stop offset="100%" stop-color="#0C1629"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00D9FF"/>
+      <stop offset="100%" stop-color="#00F7FF"/>
+    </linearGradient>
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .mono { font-family: 'JetBrains Mono', monospace; }
+      .name { fill: #F1F5F9; font-size: 21px; font-weight: 600; }
+      .desc { fill: #94A3B8; font-size: 14px; }
+      .tag { fill: #7DD3FC; font-size: 11px; }
+      .muted { fill: #64748B; font-size: 12px; }
+      .card { fill: #091321; stroke: #193651; stroke-width: 1.2; }
+    </style>
+  </defs>
+
+  <rect width="1280" height="850" rx="18" fill="url(#bg)" stroke="#153E63" stroke-width="2"/>
+
+  <text x="54" y="54" class="mono" fill="#00E5FF" font-size="13">SELECTED WORK / 2026</text>
+  <text x="54" y="105" class="mono" fill="#F8FAFC" font-size="34" font-weight="700">PROJECT ARCHIVE</text>
+  <text x="56" y="134" class="mono" fill="#8496AA" font-size="14">A collection of products, experiments and systems built through code.</text>
+  <line x1="54" y1="158" x2="1226" y2="158" stroke="#193651"/>
+
+  <!-- Row 1 -->
+  <rect class="card" x="54" y="185" width="570" height="145" rx="12"/>
+  <rect x="54" y="185" width="3" height="145" rx="2" fill="url(#cyan)"/>
+  <text x="80" y="218" class="mono" fill="#00E5FF" font-size="11">01 / AI EXPERIENCE</text>
+  <text x="80" y="254" class="mono name">Shadow Strategist</text>
+  <text x="80" y="280" class="mono desc">A voice-interactive chess experience powered by AI.</text>
+  <text x="80" y="306" class="mono tag">AI  ·  VOICE INTERACTION  ·  CHESS</text>
+  <text x="590" y="218" class="mono" fill="#34D399" font-size="11" text-anchor="end">LIVE</text>
+
+  <rect class="card" x="656" y="185" width="570" height="145" rx="12"/>
+  <rect x="656" y="185" width="3" height="145" rx="2" fill="url(#purple)"/>
+  <text x="682" y="218" class="mono" fill="#A78BFA" font-size="11">02 / AI APPLICATION</text>
+  <text x="682" y="254" class="mono name">Rogue Mentor</text>
+  <text x="682" y="280" class="mono desc">An interactive AI mentor designed for guided learning.</text>
+  <text x="682" y="306" class="mono tag">GENERATIVE AI  ·  INTERACTIVE APP</text>
+  <text x="1192" y="218" class="mono" fill="#34D399" font-size="11" text-anchor="end">LIVE</text>
+
+  <!-- Row 2 -->
+  <rect class="card" x="54" y="350" width="570" height="145" rx="12"/>
+  <rect x="54" y="350" width="3" height="145" rx="2" fill="url(#purple)"/>
+  <text x="80" y="383" class="mono" fill="#A78BFA" font-size="11">03 / WEB3 PLATFORM</text>
+  <text x="80" y="419" class="mono name">Bounty Network</text>
+  <text x="80" y="445" class="mono desc">A Web3 bounty marketplace with wallet-based rewards.</text>
+  <text x="80" y="471" class="mono tag">ETHEREUM  ·  SOLIDITY  ·  ESCROW</text>
+  <text x="590" y="383" class="mono" fill="#34D399" font-size="11" text-anchor="end">LIVE</text>
+
+  <rect class="card" x="656" y="350" width="570" height="145" rx="12"/>
+  <rect x="656" y="350" width="3" height="145" rx="2" fill="url(#cyan)"/>
+  <text x="682" y="383" class="mono" fill="#00E5FF" font-size="11">04 / CYBERSECURITY</text>
+  <text x="682" y="419" class="mono name">Cyber Labs</text>
+  <text x="682" y="445" class="mono desc">An interactive sandbox exploring offensive and defensive security.</text>
+  <text x="682" y="471" class="mono tag">CYBERSECURITY  ·  INTERACTIVE SANDBOX</text>
+  <text x="1192" y="383" class="mono" fill="#34D399" font-size="11" text-anchor="end">LIVE</text>
+
+  <!-- Row 3 -->
+  <rect class="card" x="54" y="515" width="570" height="145" rx="12"/>
+  <rect x="54" y="515" width="3" height="145" rx="2" fill="url(#cyan)"/>
+  <text x="80" y="548" class="mono" fill="#00E5FF" font-size="11">05 / AUTOMATION</text>
+  <text x="80" y="584" class="mono name">Lead Scout</text>
+  <text x="80" y="610" class="mono desc">Turns business discovery into a streamlined outreach workflow.</text>
+  <text x="80" y="636" class="mono tag">BUSINESS DATA  ·  APIS  ·  AUTOMATION</text>
+  <text x="590" y="548" class="mono" fill="#34D399" font-size="11" text-anchor="end">LIVE</text>
+
+  <rect class="card" x="656" y="515" width="570" height="145" rx="12"/>
+  <rect x="656" y="515" width="3" height="145" rx="2" fill="url(#purple)"/>
+  <text x="682" y="548" class="mono" fill="#A78BFA" font-size="11">06 / BRAND INTELLIGENCE</text>
+  <text x="682" y="584" class="mono name">Brand IQ</text>
+  <text x="682" y="610" class="mono desc">An intelligent platform for brand-aware content and social automation.</text>
+  <text x="682" y="636" class="mono tag">RAG  ·  AI CONTENT  ·  SOCIAL AUTOMATION</text>
+  <text x="1192" y="548" class="mono" fill="#FBBF24" font-size="11" text-anchor="end">IN DEVELOPMENT</text>
+
+  <!-- Row 4 -->
+  <rect class="card" x="54" y="680" width="1172" height="110" rx="12"/>
+  <rect x="54" y="680" width="3" height="110" rx="2" fill="#64748B"/>
+  <text x="80" y="714" class="mono" fill="#94A3B8" font-size="11">07 / SEO TOOLING</text>
+  <text x="80" y="750" class="mono name">SEO Audit Engine</text>
+  <text x="430" y="746" class="mono desc">A website analysis tool for identifying technical and on-page SEO issues.</text>
+  <text x="1192" y="714" class="mono" fill="#7DD3FC" font-size="11" text-anchor="end">PROJECT</text>
+
+  <line x1="54" y1="815" x2="1226" y2="815" stroke="#193651"/>
+  <text x="56" y="837" class="mono muted">SE-UMERKHAN / SELECTED BUILDS</text>
+  <text x="1224" y="837" class="mono muted" text-anchor="end">BUILD  ·  EXPERIMENT  ·  ITERATE</text>
 </svg>
