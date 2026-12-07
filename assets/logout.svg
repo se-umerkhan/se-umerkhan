@@ -1,166 +1,80 @@
-<?xml version="1.0" encoding="UTF-8"?>
-
-<svg xmlns="http://www.w3.org/2000/svg"
-     width="1280"
-     height="500"
-     viewBox="0 0 1280 500">
-
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="460" viewBox="0 0 1280 460">
 <defs>
-
-<linearGradient id="bg"
-x1="0%"
-y1="0%"
-x2="100%"
-y2="100%">
-
-<stop offset="0%" stop-color="#04070C"/>
-<stop offset="100%" stop-color="#091424"/>
-
-</linearGradient>
-
-<filter id="glow">
-
-<feGaussianBlur stdDeviation="3" result="blur"/>
-
-<feMerge>
-<feMergeNode in="blur"/>
-<feMergeNode in="SourceGraphic"/>
-</feMerge>
-
-</filter>
-
+  <linearGradient id="bg3" x2="1" y2="1">
+    <stop stop-color="#04070C" /><stop offset="1" stop-color="#0A1527" />
+  </linearGradient>
+  <linearGradient id="name3" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#00D9FF" /><stop offset=".5" stop-color="#D5F9FF" /><stop offset="1" stop-color="#A78BFA" />
+  </linearGradient>
+  <filter id="glow3">
+    <feGaussianBlur stdDeviation="7" result="b" />
+    <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+  </filter>
 </defs>
 
-<!-- Background -->
+<rect width="1280" height="460" rx="18" fill="url(#bg3)" stroke="#163D63" stroke-width="2" />
 
-<rect
-width="1280"
-height="500"
-rx="18"
-fill="url(#bg)"
-stroke="#163D63"
-stroke-width="2"/>
 
-<!-- Header -->
+<g fill="#3D7797">
+  <circle cx="180" cy="105" r="1.5" opacity=".5" />
+  <circle cx="310" cy="330" r="1" opacity=".5" />
+  <circle cx="1050" cy="95" r="1.5" opacity=".5" />
+  <circle cx="1120" cy="320" r="1" opacity=".6" />
+  <circle cx="910" cy="370" r="1.5" opacity=".5" />
+  <circle cx="420" cy="80" r="1" opacity=".5" />
+  <circle cx="800" cy="105" r="1" opacity=".5" />
+  <circle cx="225" cy="250" r="1" opacity=".5" />
+</g>
 
-<text
-x="60"
-y="55"
-fill="#00E5FF"
-font-size="28"
-font-family="JetBrains Mono, monospace"
-filter="url(#glow)">
 
-se-umerkhan@github:~$ logout
+<g fill="none" stroke="#00D9FF" stroke-width="1" opacity=".25">
+  <path d="M250 220 Q420 80 640 220 T1030 220">
+    <animate attributeName="stroke-dasharray" values="0 1000;550 450;0 1000" calcMode="spline" keySplines="0.4 0 0.2 1; 0.4 0 0.2 1" dur="5.5s" repeatCount="indefinite" />
+  </path>
+  <path d="M300 250 Q640 420 980 250" stroke="#A78BFA">
+    <animate attributeName="stroke-dasharray" values="0 1000;500 500;0 1000" calcMode="spline" keySplines="0.4 0 0.2 1; 0.4 0 0.2 1" dur="5.5s" repeatCount="indefinite" />
+  </path>
+</g>
 
+
+<text x="640" y="245" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="84" font-weight="700" letter-spacing="8" fill="url(#name3)" filter="url(#glow3)" opacity="0">
+  Umer Khan
+  <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.14;.32;.72;.92;1" calcMode="spline" keySplines="0 0 1 1; 0.22 1 0.36 1; 0 0 1 1; 0.64 0 0.78 0; 0 0 1 1" dur="5.5s" repeatCount="indefinite" />
+  <animate attributeName="letter-spacing" values="24;24;8;8;30;24" keyTimes="0;.14;.32;.72;.92;1" calcMode="spline" keySplines="0 0 1 1; 0.22 1 0.36 1; 0 0 1 1; 0.64 0 0.78 0; 0 0 1 1" dur="5.5s" repeatCount="indefinite" />
 </text>
 
-<line
-x1="50"
-y1="75"
-x2="1230"
-y2="75"
-stroke="#184B75"/>
 
-<!-- Shutdown Sequence -->
+<g fill="#00E5FF" filter="url(#glow3)">
+  <circle cx="340" cy="170" r="3">
+    <animate attributeName="cx" values="340;340;410;410;340" keyTimes="0;.14;.32;.72;1" calcMode="spline" keySplines="0 0 1 1; 0.22 1 0.36 1; 0 0 1 1; 0.64 0 0.78 0" dur="5.5s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="170;170;205;205;170" keyTimes="0;.14;.32;.72;1" calcMode="spline" keySplines="0 0 1 1; 0.22 1 0.36 1; 0 0 1 1; 0.64 0 0.78 0" dur="5.5s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="940" cy="290" r="3">
+    <animate attributeName="cx" values="940;940;870;870;940" keyTimes="0;.14;.32;.72;1" calcMode="spline" keySplines="0 0 1 1; 0.22 1 0.36 1; 0 0 1 1; 0.64 0 0.78 0" dur="5.5s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="290;290;205;205;290" keyTimes="0;.14;.32;.72;1" calcMode="spline" keySplines="0 0 1 1; 0.22 1 0.36 1; 0 0 1 1; 0.64 0 0.78 0" dur="5.5s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="520" cy="110" r="2.5">
+    <animate attributeName="cx" values="520;520;550;550;520" keyTimes="0;.14;.32;.72;1" calcMode="spline" keySplines="0 0 1 1; 0.22 1 0.36 1; 0 0 1 1; 0.64 0 0.78 0" dur="5.5s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="110;110;185;185;110" keyTimes="0;.14;.32;.72;1" calcMode="spline" keySplines="0 0 1 1; 0.22 1 0.36 1; 0 0 1 1; 0.64 0 0.78 0" dur="5.5s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="760" cy="350" r="2.5">
+    <animate attributeName="cx" values="760;760;730;730;760" keyTimes="0;.14;.32;.72;1" calcMode="spline" keySplines="0 0 1 1; 0.22 1 0.36 1; 0 0 1 1; 0.64 0 0.78 0" dur="5.5s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="350;350;255;255;350" keyTimes="0;.14;.32;.72;1" calcMode="spline" keySplines="0 0 1 1; 0.22 1 0.36 1; 0 0 1 1; 0.64 0 0.78 0" dur="5.5s" repeatCount="indefinite" />
+  </circle>
+</g>
 
-<text x="80" y="130"
-fill="#00E5FF"
-font-size="22"
-font-family="JetBrains Mono">
 
-Stopping active services...
+<g fill="#A78BFA" filter="url(#glow3)">
+  <circle cx="280" cy="280" r="2.5">
+    <animate attributeName="cx" values="280;280;390;390;280" keyTimes="0;.14;.32;.72;1" calcMode="spline" keySplines="0 0 1 1; 0.22 1 0.36 1; 0 0 1 1; 0.64 0 0.78 0" dur="5.5s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="280;280;220;220;280" keyTimes="0;.14;.32;.72;1" calcMode="spline" keySplines="0 0 1 1; 0.22 1 0.36 1; 0 0 1 1; 0.64 0 0.78 0" dur="5.5s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="1000" cy="160" r="2.5">
+    <animate attributeName="cx" values="1000;1000;890;890;1000" keyTimes="0;.14;.32;.72;1" calcMode="spline" keySplines="0 0 1 1; 0.22 1 0.36 1; 0 0 1 1; 0.64 0 0.78 0" dur="5.5s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="160;160;220;220;160" keyTimes="0;.14;.32;.72;1" calcMode="spline" keySplines="0 0 1 1; 0.22 1 0.36 1; 0 0 1 1; 0.64 0 0.78 0" dur="5.5s" repeatCount="indefinite" />
+  </circle>
+</g>
 
-</text>
 
-<text x="110" y="180"
-fill="#FFFFFF"
-font-size="20"
-font-family="JetBrains Mono">
-
-✓ Repositories cached
-
-</text>
-
-<text x="110" y="220"
-fill="#FFFFFF"
-font-size="20"
-font-family="JetBrains Mono">
-
-✓ Projects synchronized
-
-</text>
-
-<text x="110" y="260"
-fill="#FFFFFF"
-font-size="20"
-font-family="JetBrains Mono">
-
-✓ AI modules unloaded
-
-</text>
-
-<text x="110" y="300"
-fill="#FFFFFF"
-font-size="20"
-font-family="JetBrains Mono">
-
-✓ Network connection closed
-
-</text>
-
-<!-- Progress Bar -->
-
-<rect
-x="80"
-y="350"
-width="1120"
-height="18"
-rx="9"
-fill="#173049"/>
-
-<rect
-x="80"
-y="350"
-width="1120"
-height="18"
-rx="9"
-fill="#00E5FF">
-
-<animate
-    attributeName="width"
-    values="1120;0;0;1120;1120"
-    keyTimes="0;0.35;0.55;0.56;1"
-    dur="8s"
-    repeatCount="indefinite"/>
-
-</rect>
-
-<!-- Goodbye -->
-
-<text
-x="640"
-y="430"
-text-anchor="middle"
-fill="#00E5FF"
-font-size="26"
-font-family="JetBrains Mono"
-filter="url(#glow)">
-
-System Powered Down
-
-</text>
-
-<text
-x="640"
-y="465"
-text-anchor="middle"
-fill="#7DD3FC"
-font-size="18"
-font-family="JetBrains Mono">
-
-Thanks for visiting. See you in the next commit.
-
-</text>
-
+<text x="640" y="335" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="13" letter-spacing="4" fill="#7892A9" opacity=".8">UNTIL NEXT COMMIT.</text>
 </svg>
