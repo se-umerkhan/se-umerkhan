@@ -90,7 +90,7 @@
       <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
     </circle>
     <text x="290" y="205" class="mono label" text-anchor="middle">PORTFOLIO</text>
-    <text x="290" y="228" class="mono url" text-anchor="middle">umerkhan.framer.website</text>
+    <text x="290" y="228" class="mono url" text-anchor="middle">muhammedumerkhan.com</text>
   </g>
 
   <!-- Behance node -->
